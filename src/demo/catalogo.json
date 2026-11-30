@@ -1,0 +1,858 @@
+[
+ {
+  "id": "LB-001",
+  "referencia": "LB-001",
+  "nombre": "Pantalón bota recta jogger unicolor",
+  "tipo": "prenda",
+  "categoria": "pantalón",
+  "genero": "hombre",
+  "precio": 107910,
+  "precioOriginal": 119900,
+  "imagenUrl": "/products/product-01.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-001-28",
+    "talla": "28",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-001-30",
+    "talla": "30",
+    "color": "único",
+    "stock": 2
+   },
+   {
+    "id": "LB-001-32",
+    "talla": "32",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-001-34",
+    "talla": "34",
+    "color": "único",
+    "stock": 4
+   }
+  ]
+ },
+ {
+  "id": "LB-002",
+  "referencia": "LB-002",
+  "nombre": "Camiseta oversize unicolor manga corta",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "hombre",
+  "precio": 46710,
+  "precioOriginal": 51900,
+  "imagenUrl": "/products/product-02.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-002-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-002-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-002-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 7
+   },
+   {
+    "id": "LB-002-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 6
+   },
+   {
+    "id": "LB-002-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 8
+   }
+  ]
+ },
+ {
+  "id": "LB-003",
+  "referencia": "LB-003",
+  "nombre": "Camiseta oversize unicolor manga corta gris",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "hombre",
+  "precio": 46710,
+  "precioOriginal": 51900,
+  "imagenUrl": "/products/product-03.svg",
+  "promocional": true,
+  "variantes": [
+   {
+    "id": "LB-003-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-003-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-003-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 1
+   },
+   {
+    "id": "LB-003-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 6
+   },
+   {
+    "id": "LB-003-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 8
+   }
+  ]
+ },
+ {
+  "id": "LB-004",
+  "referencia": "LB-004",
+  "nombre": "Chaqueta cuello trucker en PU negra",
+  "tipo": "prenda",
+  "categoria": "chaqueta",
+  "genero": "hombre",
+  "precio": 215910,
+  "precioOriginal": 239900,
+  "imagenUrl": "/products/product-04.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-004-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 9
+   },
+   {
+    "id": "LB-004-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-004-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-004-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-004-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 11
+   }
+  ]
+ },
+ {
+  "id": "LB-005",
+  "referencia": "LB-005",
+  "nombre": "Buzo unicolor tie dye oversize con capota",
+  "tipo": "prenda",
+  "categoria": "buzo",
+  "genero": "hombre",
+  "precio": 125910,
+  "precioOriginal": 139900,
+  "imagenUrl": "/products/product-05.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-005-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-005-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 8
+   },
+   {
+    "id": "LB-005-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-005-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-005-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "LB-006",
+  "referencia": "LB-006",
+  "nombre": "Camiseta manga corta negra oversize con textos",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "hombre",
+  "precio": 66510,
+  "precioOriginal": 73900,
+  "imagenUrl": "/products/product-06.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-006-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-006-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-006-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 6
+   },
+   {
+    "id": "LB-006-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 4
+   },
+   {
+    "id": "LB-006-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 7
+   }
+  ]
+ },
+ {
+  "id": "LB-007",
+  "referencia": "LB-007",
+  "nombre": "Camiseta unicolor oversize cuello redondo",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "hombre",
+  "precio": 66510,
+  "precioOriginal": 73900,
+  "imagenUrl": "/products/product-07.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-007-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-007-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-007-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 3
+   },
+   {
+    "id": "LB-007-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 9
+   },
+   {
+    "id": "LB-007-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 1
+   }
+  ]
+ },
+ {
+  "id": "LB-008",
+  "referencia": "LB-008",
+  "nombre": "Camiseta polo unicolor con contrastes y texturas",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "hombre",
+  "precio": 71910,
+  "precioOriginal": 79900,
+  "imagenUrl": "/products/product-08.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-008-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 3
+   },
+   {
+    "id": "LB-008-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-008-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 1
+   },
+   {
+    "id": "LB-008-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-008-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 1
+   }
+  ]
+ },
+ {
+  "id": "LB-009",
+  "referencia": "LB-009",
+  "nombre": "Camiseta polo unicolor con texturas y franjas",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "hombre",
+  "precio": 71910,
+  "precioOriginal": 79900,
+  "imagenUrl": "/products/product-09.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-009-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-009-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 12
+   },
+   {
+    "id": "LB-009-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 9
+   },
+   {
+    "id": "LB-009-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 6
+   },
+   {
+    "id": "LB-009-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 0
+   }
+  ]
+ },
+ {
+  "id": "LB-010",
+  "referencia": "LB-010",
+  "nombre": "Chaqueta cuello trucker negra en PU",
+  "tipo": "prenda",
+  "categoria": "chaqueta",
+  "genero": "mujer",
+  "precio": 215910,
+  "precioOriginal": 239900,
+  "imagenUrl": "/products/product-10.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-010-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 6
+   },
+   {
+    "id": "LB-010-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 2
+   },
+   {
+    "id": "LB-010-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-010-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 2
+   },
+   {
+    "id": "LB-010-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 8
+   }
+  ]
+ },
+ {
+  "id": "LB-011",
+  "referencia": "LB-011",
+  "nombre": "Falda larga crema clara con rayas, tiro bajo",
+  "tipo": "prenda",
+  "categoria": "falda",
+  "genero": "mujer",
+  "precio": 80910,
+  "precioOriginal": 89900,
+  "imagenUrl": "/products/product-11.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-011-28",
+    "talla": "28",
+    "color": "único",
+    "stock": 8
+   },
+   {
+    "id": "LB-011-30",
+    "talla": "30",
+    "color": "único",
+    "stock": 9
+   },
+   {
+    "id": "LB-011-32",
+    "talla": "32",
+    "color": "único",
+    "stock": 7
+   },
+   {
+    "id": "LB-011-34",
+    "talla": "34",
+    "color": "único",
+    "stock": 1
+   }
+  ]
+ },
+ {
+  "id": "LB-012",
+  "referencia": "LB-012",
+  "nombre": "Camiseta café con rayas y manga sisa",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "mujer",
+  "precio": 57510,
+  "precioOriginal": 63900,
+  "imagenUrl": "/products/product-12.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-012-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 8
+   },
+   {
+    "id": "LB-012-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 4
+   },
+   {
+    "id": "LB-012-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-012-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 4
+   },
+   {
+    "id": "LB-012-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 0
+   }
+  ]
+ },
+ {
+  "id": "LB-013",
+  "referencia": "LB-013",
+  "nombre": "Blusa manga larga café oscura con rayas",
+  "tipo": "prenda",
+  "categoria": "blusa",
+  "genero": "mujer",
+  "precio": 113310,
+  "precioOriginal": 125900,
+  "imagenUrl": "/products/product-13.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-013-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-013-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-013-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-013-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-013-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 12
+   }
+  ]
+ },
+ {
+  "id": "LB-014",
+  "referencia": "LB-014",
+  "nombre": "Blusa strapless unicolor, borde tipo globo",
+  "tipo": "prenda",
+  "categoria": "blusa",
+  "genero": "mujer",
+  "precio": 104310,
+  "precioOriginal": 115900,
+  "imagenUrl": "/products/product-14.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-014-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-014-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 1
+   },
+   {
+    "id": "LB-014-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 8
+   },
+   {
+    "id": "LB-014-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 9
+   },
+   {
+    "id": "LB-014-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 2
+   }
+  ]
+ },
+ {
+  "id": "LB-015",
+  "referencia": "LB-015",
+  "nombre": "Body manga corta crema, efecto drapeado",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "mujer",
+  "precio": 57510,
+  "precioOriginal": 63900,
+  "imagenUrl": "/products/product-15.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-015-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 4
+   },
+   {
+    "id": "LB-015-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-015-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-015-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 1
+   },
+   {
+    "id": "LB-015-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 10
+   }
+  ]
+ },
+ {
+  "id": "LB-016",
+  "referencia": "LB-016",
+  "nombre": "Camiseta café oscura, manga corta tipo globo",
+  "tipo": "prenda",
+  "categoria": "camiseta",
+  "genero": "mujer",
+  "precio": 57510,
+  "precioOriginal": 63900,
+  "imagenUrl": "/products/product-16.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-016-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-016-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-016-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-016-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-016-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 11
+   }
+  ]
+ },
+ {
+  "id": "LB-017",
+  "referencia": "LB-017",
+  "nombre": "Vestido largo café oscuro con diseños",
+  "tipo": "prenda",
+  "categoria": "vestido",
+  "genero": "mujer",
+  "precio": 113310,
+  "precioOriginal": 125900,
+  "imagenUrl": "/products/product-17.svg",
+  "promocional": true,
+  "variantes": [
+   {
+    "id": "LB-017-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 3
+   },
+   {
+    "id": "LB-017-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 11
+   },
+   {
+    "id": "LB-017-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 9
+   },
+   {
+    "id": "LB-017-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 7
+   },
+   {
+    "id": "LB-017-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 9
+   }
+  ]
+ },
+ {
+  "id": "LB-018",
+  "referencia": "LB-018",
+  "nombre": "Blusa manga corta kaki clara con cinturón",
+  "tipo": "prenda",
+  "categoria": "blusa",
+  "genero": "mujer",
+  "precio": 113310,
+  "precioOriginal": 125900,
+  "imagenUrl": "/products/product-18.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-018-XS",
+    "talla": "XS",
+    "color": "único",
+    "stock": 5
+   },
+   {
+    "id": "LB-018-S",
+    "talla": "S",
+    "color": "único",
+    "stock": 0
+   },
+   {
+    "id": "LB-018-M",
+    "talla": "M",
+    "color": "único",
+    "stock": 6
+   },
+   {
+    "id": "LB-018-L",
+    "talla": "L",
+    "color": "único",
+    "stock": 2
+   },
+   {
+    "id": "LB-018-XL",
+    "talla": "XL",
+    "color": "único",
+    "stock": 0
+   }
+  ]
+ },
+ {
+  "id": "LB-019",
+  "referencia": "LB-019",
+  "nombre": "Short de jean gris con diseños, tiro alto",
+  "tipo": "prenda",
+  "categoria": "short",
+  "genero": "mujer",
+  "precio": 95310,
+  "precioOriginal": 105900,
+  "imagenUrl": "/products/product-19.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-019-28",
+    "talla": "28",
+    "color": "único",
+    "stock": 3
+   },
+   {
+    "id": "LB-019-30",
+    "talla": "30",
+    "color": "único",
+    "stock": 10
+   },
+   {
+    "id": "LB-019-32",
+    "talla": "32",
+    "color": "único",
+    "stock": 3
+   },
+   {
+    "id": "LB-019-34",
+    "talla": "34",
+    "color": "único",
+    "stock": 3
+   }
+  ]
+ },
+ {
+  "id": "LB-020",
+  "referencia": "LB-020",
+  "nombre": "Jean súper open leg azul intenso",
+  "tipo": "prenda",
+  "categoria": "jean",
+  "genero": "mujer",
+  "precio": 114210,
+  "precioOriginal": 126900,
+  "imagenUrl": "/products/product-20.svg",
+  "promocional": false,
+  "variantes": [
+   {
+    "id": "LB-020-28",
+    "talla": "28",
+    "color": "único",
+    "stock": 8
+   },
+   {
+    "id": "LB-020-30",
+    "talla": "30",
+    "color": "único",
+    "stock": 3
+   },
+   {
+    "id": "LB-020-32",
+    "talla": "32",
+    "color": "único",
+    "stock": 1
+   },
+   {
+    "id": "LB-020-34",
+    "talla": "34",
+    "color": "único",
+    "stock": 2
+   }
+  ]
+ }
+]

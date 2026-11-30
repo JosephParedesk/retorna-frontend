@@ -50,3 +50,11 @@ un rechazo por vencimiento, pon una fecha de hace más de 30 días al confirmar 
 npm run build
 npm run preview
 ```
+
+## Demo sin backend
+
+Con `VITE_DEMO=1` el frontend no llama a la API: usa `src/demo/api.js`, que reproduce en el navegador el motor de reglas y el modelo dinámico del backend y guarda los pedidos en `localStorage`. Es lo que se publica en Vercel (ver `vercel.json`).
+
+```bash
+VITE_DEMO=1 npm run build
+```
